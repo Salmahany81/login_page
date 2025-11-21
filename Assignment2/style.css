@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("images/nature.jpg") no-repeat center center/cover;
+}
+
+.container {
+    width: 350px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 100px auto;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.icons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.icon {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    color: white;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+.fb { background: #ff4e50; }
+.tw { background: #ff7f50; }
+.li { background: #ffb347; }
+
+form label {
+    display: block;
+    font-size: 14px;
+    margin: 15px 0 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px 0;
+    border: none;
+    border-bottom: 1px solid #aaa;
+    outline: none;
+}
+
+.remember {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(to right, #ff4e50, #ffa54c);
+    color: #fff;
+}
